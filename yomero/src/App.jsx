@@ -1,17 +1,3 @@
-/*
-Portfolio_AngelAlexis.jsx
-Single-file React component (default export) using Tailwind CSS classes.
-
-Instrucciones rápidas:
-1) Crear proyecto con Vite + React: `npm create vite@latest my-portfolio -- --template react`
-2) Instalar Tailwind (si quieres las clases usadas aquí): sigue la guía oficial de Tailwind para Vite.
-3) Poner este archivo en `src/App.jsx` o importarlo desde `src/main.jsx`.
-4) Ejecutar local: `npm install` y `npm run dev`.
-5) Subir el repositorio a GitHub y desplegar en Vercel (ver instrucciones en el README dentro del chat).
-
-Nota sobre certificado de seguridad (HTTPS): si vas a desplegar en Vercel, Vercel proporciona certificados TLS/SSL automáticamente (Let\'s Encrypt) para tu dominio y los dominios `*.vercel.app`. Si usas un dominio personalizado en Vercel, también recibirás HTTPS automático. Si quieres un certificado manual (no necesario con Vercel) puedes obtenerlo con Let's Encrypt (Certbot) o usar Cloudflare.
-*/
-
 import React from 'react';
 
 export default function App() {
@@ -63,26 +49,6 @@ export default function App() {
             </div>
           </section>
 
-          <section className="mt-8 p-4 bg-gray-50 rounded-lg border">
-            <h2 className="text-lg font-medium">Hosting público</h2>
-            <p className="mt-2 text-gray-600">
-              Este sitio puede desplegarse en Vercel. Los pasos básicos son:
-            </p>
-            <ol className="list-decimal list-inside mt-2 text-gray-600">
-              <li>Crear un repositorio en GitHub con tu código.</li>
-              <li>Desde Vercel, conectar tu cuenta de GitHub y seleccionar el repositorio.</li>
-              <li>Vercel detectará el proyecto y desplegará automáticamente (usa el comando de build de tu proyecto: por ejemplo `npm run build`).</li>
-            </ol>
-
-            <h3 className="mt-4 font-medium">Certificado de seguridad (HTTPS)</h3>
-            <p className="mt-2 text-gray-600">
-              Vercel provee certificados TLS/SSL automáticamente (Let\'s Encrypt). Si usas el dominio `*.vercel.app` o conectas un dominio personalizado en Vercel, Vercel configurará HTTPS sin acciones extra.
-            </p>
-
-            <p className="mt-2 text-gray-600">
-              Si quisieras obtener un certificado por tu cuenta (no necesario en Vercel): Let's Encrypt (Certbot) o servicios como Cloudflare (Free SSL) funcionan muy bien.
-            </p>
-          </section>
 
           <section className="mt-6 flex gap-3">
             <a href="https://vercel.com/docs" target="_blank" rel="noreferrer" className="text-sm underline">
