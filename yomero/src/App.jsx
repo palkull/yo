@@ -38,7 +38,7 @@ export default function App() {
         <header className="flex flex-col md:flex-row items-center gap-6">
           <div className="w-36 h-36 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
             <img
-              src="/mi-foto.jpg"
+              src="./assets/66a.jpg"
               alt="Foto de Angel Alexis"
               className="object-cover w-full h-full"
             />
