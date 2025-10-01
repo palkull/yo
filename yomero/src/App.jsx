@@ -24,9 +24,9 @@ export default function App() {
         <header className="flex flex-col md:flex-row items-center gap-6">
           <div className="w-36 h-36 rounded-xl overflow-hidden bg-gray-100 flex items-center justify-center">
             <img
-              src="./assets/66a.jpg"
+              src="https://i.kym-cdn.com/photos/images/newsfeed/001/485/946/66a.jpg"
               alt="Foto de Angel Alexis"
-              className="object-cover w-full h-full"
+              className="object-cover w-full h-full "
             />
           </div>
 
@@ -50,14 +50,7 @@ export default function App() {
           </section>
 
 
-          <section className="mt-6 flex gap-3">
-            <a href="https://vercel.com/docs" target="_blank" rel="noreferrer" className="text-sm underline">
-              Documentación Vercel
-            </a>
-            <a href="https://letsencrypt.org/" target="_blank" rel="noreferrer" className="text-sm underline">
-              Let's Encrypt
-            </a>
-          </section>
+          
         </main>
 
         <footer className="mt-8 text-sm text-gray-500 text-center">
